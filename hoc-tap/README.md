@@ -22,7 +22,9 @@ nền ngồi giữa khung, ngôi sao lấp lánh, nhãn pill, CTA "Comment ...".
 - `ngay-YYYY-MM-DD/` — dự án/hiệu ứng thử nghiệm của ngày đó (+ ảnh snapshot hoặc mp4 ngắn).
 
 ## Lưu ý môi trường (đã gặp)
-- `cdn.jsdelivr.net` bị chặn: dùng `npm i gsap` rồi copy `gsap.min.js` vào assets.
+- Môi trường "hi" đã mở `cdn.jsdelivr.net` và Hugging Face; GSAP cục bộ trong assets vẫn dùng được.
+- `hyperframes transcribe` (Whisper) cần `NODE_USE_ENV_PROXY=1` trước lệnh để tải mô hình qua proxy. Tiếng Việt: `-l vi -m medium` hoặc `large-v3`.
+- Quy trình làm video thật: xem `HUONG-DAN-VIDEO.md` ở gốc kho.
 - Google Fonts: tải file woff2 về `assets/fonts/` (fonts.gstatic.com truy cập được).
 - `hyperframes init` phải kèm `--skip-skills --non-interactive` (cài skill toàn cục bị chặn).
 - Không tween `top`/`left`/`letterSpacing` (bị giật khi render) — dùng x/y/scale/opacity.
