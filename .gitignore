@@ -1,2 +1,4 @@
 node_modules/
 .hyperframes/
+video-goc/*
+!video-goc/.gitkeep
